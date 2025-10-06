@@ -19,6 +19,21 @@ body {
     grid-row: 1 / 5;
 }
 
+.navbar {
+    display: grid;
+}
+
+.nav-guide, .user-settings {
+    list-style-type: none;
+    padding: 0;
+    display: grid;
+    gap: 15px;
+}
+
+.nav-guide-item, .user-setting {
+    border-bottom: 2px solid orange;
+}
+
 .dash-body {
     border: 2px solid red;
     grid-column: 2 / 6;
