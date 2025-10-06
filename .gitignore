@@ -1,0 +1,5 @@
+# ignore mac files
+.DS_Store
+._*
+# ignore dashboard design png
+odin-dashboard-design.png
