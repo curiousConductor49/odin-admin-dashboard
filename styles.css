@@ -12,6 +12,28 @@ body {
 .dash-header {
     border: 2px solid green;
     grid-column: 2 / 6;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.search-container {
+    border: 2px solid blue;
+    grid-column: 1 / 3;
+}
+
+.user-info {
+    border: 2px solid palegoldenrod;
+}
+
+.user-greeting {
+    border: 2px solid olivedrab;
+    grid-column: 1 / 3;
+}
+
+.user-buttons {
+    border: 2px solid palevioletred;
+    grid-column: 3 / 4;
 }
 
 .dash-sidebar {
