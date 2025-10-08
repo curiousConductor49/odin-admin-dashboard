@@ -1,3 +1,10 @@
+:root {
+    --main-grey: #403F3A;
+    --accent-grey: #85847A;
+    --main-gold: #F0BF48;
+    --off-white: #F2EFE9;
+}
+
 body {
     margin: 0;
 }
