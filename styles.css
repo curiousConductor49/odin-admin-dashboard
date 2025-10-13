@@ -11,14 +11,12 @@
 }
 
 .dash-container {
-    /* border: 2px solid orange; */
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     grid-template-rows: repeat(5, 1fr);
 }
 
 .dash-header {
-    /* border: 2px solid green; */
     grid-column: 2 / 6;
     grid-row: 1 / 2;
     display: grid;
@@ -29,7 +27,6 @@
 }
 
 .search-container {
-    /* border: 2px solid blue; */
     background-color: var(--accent-grey);
     grid-column: 1 / 3;
     padding-inline-start: 20px;
@@ -49,7 +46,6 @@
 }
 
 .user-info {
-    /* border: 2px solid palegoldenrod; */
     background-color: var(--accent-grey);
     color: var(--off-white);
     display: flex;
@@ -59,7 +55,6 @@
 }
 
 .user-greeting {
-    /* border: 2px solid olivedrab; */
     background-color: var(--off-white);
     grid-column: 1 / 3;
     padding-inline-start: 20px;
@@ -82,7 +77,6 @@
 }
 
 .user-buttons {
-    /* border: 2px solid palevioletred; */
     background-color: var(--main-grey);
     grid-column: 3 / 4;
     display: flex;
@@ -105,7 +99,6 @@
 }
 
 .dash-sidebar {
-    /* border: 2px solid purple; */
     background-color: var(--accent-grey);
     font-family: "Red Hat Display", 'Courier New', Courier, monospace, system-ui;
     border-right: 2px solid var(--main-gold);
@@ -137,7 +130,6 @@
 }
 
 .dash-body {
-    /* border: 2px solid red; */
     font-family: "Red Hat Display", 'Courier New', Courier, monospace, system-ui;
     grid-column: 2 / 6;
     grid-row: 2 / 6;
@@ -147,7 +139,6 @@
 }
 
 .observations-container {
-    /* border: 2px solid seagreen; */
     background-color: var(--main-grey);
     color: var(--off-white);
     grid-column: 1 / 3;
