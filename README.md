@@ -2,7 +2,7 @@
 A simple one-page site that models a user dashboard using vanilla HTML and CSS, with a responsive emphasis on Grid. My submission for The Odin Project's Admin Dashboard project.
 
 ## Site Deployment
-Visit the live site here: 
+Visit the live site here: [https://curiousconductor49.github.io/odin-admin-dashboard/](https://curiousconductor49.github.io/odin-admin-dashboard/)
 
 ## Local Setup
 1. Clone the repo (SSH key): ```git@github.com:curiousConductor49/odin-admin-dashboard.git```
