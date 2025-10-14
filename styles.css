@@ -37,12 +37,16 @@
     gap: 10px;
 }
 
-#searchbar-icon {
+#searchbar-input {
     background-color: var(--off-white);
+    border: none;
     border-radius: 10px;
+    padding-inline-start: 5px;
     height: 30px;
     flex-basis: 500px;
     min-width: 150px;
+    font-family: "Red Hat Display", 'Courier New', Courier, monospace, system-ui;
+    font-size: 1.125rem;
 }
 
 .user-info {
