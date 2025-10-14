@@ -138,6 +138,11 @@
     gap: 15px;
 }
 
+.navbar a {
+    text-decoration: none;
+    color: var(--off-white)
+}
+
 .dash-body {
     font-family: "Red Hat Display", 'Courier New', Courier, monospace, system-ui;
     grid-column: 2 / 6;
