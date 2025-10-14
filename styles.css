@@ -100,6 +100,11 @@
     color: var(--off-white);
     font-weight: 500;
     font-size: 1rem;
+    cursor: pointer;
+}
+
+.user-buttons button:hover {
+    color: var(--main-grey);
 }
 
 .dash-sidebar {
