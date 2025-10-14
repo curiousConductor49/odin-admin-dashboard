@@ -107,25 +107,22 @@
     color: var(--main-grey);
 }
 
-.dash-sidebar {
+.dash-navbar {
     background-color: var(--accent-grey);
     font-family: "Red Hat Display", 'Courier New', Courier, monospace, system-ui;
     border-right: 2px solid var(--main-gold);
     padding: 15px;
     grid-row: 1 / 6;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
 }
 
-.dash-sidebar h2 {
+.dash-navbar h2 {
     color: var(--off-white);
-    margin-block-end: 30px;
 }
 
-.navbar {
-    display: grid;
-    gap: 40px;
-}
-
-.navbar li {
+.dash-navbar li {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -138,7 +135,7 @@
     gap: 15px;
 }
 
-.navbar a {
+.dash-navbar a {
     text-decoration: none;
     color: var(--off-white)
 }
